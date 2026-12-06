@@ -1,11 +1,26 @@
 # Dataset
 
-This directory contains information about the dataset used in TUBES-AI-16.
+Folder ini digunakan untuk menyimpan dan mendokumentasikan dataset yang digunakan dalam proyek TUBES-AI-16.
 
-Dataset Name: Individual Household Electric Power Consumption
+## Sumber Dataset
 
-Source: UCI Machine Learning Repository
+Nama Dataset: Individual Household Electric Power Consumption
 
-Link: https://archive.ics.uci.edu/dataset/235/individual+household+electric+power+consumption
+Sumber: UCI Machine Learning Repository
 
-The dataset is used for daily electricity consumption forecasting.
+Tautan: https://archive.ics.uci.edu/dataset/235/individual+household+electric+power+consumption
+
+## Deskripsi Dataset
+
+Dataset berisi data pengukuran konsumsi listrik rumah tangga dengan interval pencatatan satu menit selama kurang lebih empat tahun.
+
+Data tersebut digunakan sebagai bahan pengolahan untuk memperoleh konsumsi energi listrik harian dalam satuan kWh.
+
+## Pengolahan Data
+
+Tahapan pengolahan dataset meliputi:
+1. Pengambilan dataset.
+2. Pemeriksaan struktur dan tipe data.
+3. Penanganan missing values.
+4. Konversi data menjadi konsumsi energi harian.
+5. Pembentukan fitur berdasarkan riwayat konsumsi 28 hari sebelumnya.
