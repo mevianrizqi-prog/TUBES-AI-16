@@ -196,7 +196,7 @@ Implementasi ini diharapkan dapat mengurangi ketergantungan terhadap komputasi c
 
 - Raspberry Pi sebagai perangkat pemrosesan Edge AI.
 - ESP32 sebagai perangkat mikrokontroler untuk komunikasi dan pengiriman data.
-- Sensor atau modul pengukuran energi listrik yang digunakan dalam sistem pemantauan.
+- Sensor PZEM-004T atau modul pengukuran energi listrik yang digunakan dalam sistem pemantauan.
 
 ### Perangkat Lunak
 
